@@ -10,15 +10,13 @@ The project investigates the integration of VIIRS observations into satellite da
 
 - Automated VIIRS satellite data acquisition.
 - REST API for managing download and processing jobs.
-- Background job execution and status monitoring.
-- Retry functionality for failed jobs.
+
 - Satellite imagery processing and preview generation.
 
 ## Technologies
 
 - Python
 - FastAPI
-- PostgreSQL
 - REST APIs
 - HDF-EOS5
 - Pytest
