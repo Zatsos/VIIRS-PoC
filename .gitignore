@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+.netrc
+
+# Satellite data
+*.h5
+*.hdf
+*.tif
+*.tiff
+*.nc
+
+# Generated output
+output/
+downloads/
+*.zip
+*.log
+
+# Database files
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
